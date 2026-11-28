@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T06:30:40Z",
+  "updated": "2026-11-28T19:33:47Z",
   "launcher": {
     "build": 5,
     "key": "17ca4f63f108d807d2f9a1d7a4ddfcc14262beca",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 15,
-      "updated": "2026-11-28T06:30:40Z",
+      "version": 16,
+      "updated": "2026-11-28T19:33:47Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -219,6 +219,12 @@
           "sha1": "cd301413988df04f4f7917c8eb89e2619b2d822b",
           "size": 231171,
           "url": "https://cdn.modrinth.com/data/tfpHINm8/versions/N9uBSYmW/bblcore-26.1.2-12.6.12.jar"
+        },
+        {
+          "path": "mods/beltborne_lanterns-1.2.7-neoforge+26.1.2.jar",
+          "sha1": "cc753f23fa12dbac2b8d023361e5a20dc7677c36",
+          "size": 155302,
+          "url": "https://cdn.modrinth.com/data/NUFDZAKS/versions/DLBEWfIV/beltborne_lanterns-1.2.7-neoforge%2B26.1.2.jar"
         },
         {
           "path": "mods/better-advanced-tooltips-2601.1.0-build.11.jar",
@@ -789,6 +795,12 @@
           "sha1": "72515decb972508607dafc32a80c1630736892c5",
           "size": 3039808,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/72515decb972508607dafc32a80c1630736892c5.jar"
+        },
+        {
+          "path": "mods/holdmyitems-2.2.1-port.1-neoforge-26.1.2.jar",
+          "sha1": "905ea620c6946d1039844440b4c98434144c2f09",
+          "size": 112647,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/905ea620c6946d1039844440b4c98434144c2f09.jar"
         },
         {
           "path": "mods/HostileNeuralNetworks-26.1.2-7.0.0.jar",
