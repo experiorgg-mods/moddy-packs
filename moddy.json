@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T22:06:08Z",
+  "updated": "2026-11-28T22:35:33Z",
   "launcher": {
     "build": 6,
     "key": "28234a86fceff0bb729ae4552168d573dda728e6",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 18,
-      "updated": "2026-11-28T22:06:08Z",
+      "version": 19,
+      "updated": "2026-11-28T22:35:33Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -705,12 +705,6 @@
           "sha1": "2de0db55fdac08d61e378f1c0579ced0c06aa74b",
           "size": 1694207,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/2de0db55fdac08d61e378f1c0579ced0c06aa74b.jar"
-        },
-        {
-          "path": "mods/ftb-ranks-neoforge-26.1.2.4.jar",
-          "sha1": "5120a972a2937e60def4ff5fde56d107433d88a8",
-          "size": 137629,
-          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/5120a972a2937e60def4ff5fde56d107433d88a8.jar"
         },
         {
           "path": "mods/ftb-teams-neoforge-26.1.2.5.jar",
