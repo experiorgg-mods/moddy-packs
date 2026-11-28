@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T22:00:34Z",
+  "updated": "2026-11-28T22:06:08Z",
   "launcher": {
     "build": 6,
     "key": "28234a86fceff0bb729ae4552168d573dda728e6",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 17,
-      "updated": "2026-11-28T21:48:02Z",
+      "version": 18,
+      "updated": "2026-11-28T22:06:08Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -681,12 +681,6 @@
           "sha1": "cfd15b80a72a499f964f12b6ee6f03bef4bf0aab",
           "size": 514297,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/cfd15b80a72a499f964f12b6ee6f03bef4bf0aab.jar"
-        },
-        {
-          "path": "mods/ftb-chunks-neoforge-26.1.2.11.jar",
-          "sha1": "8c9e95bc73d23323fe862f6842d6a6962787a0b4",
-          "size": 746683,
-          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/8c9e95bc73d23323fe862f6842d6a6962787a0b4.jar"
         },
         {
           "path": "mods/ftb-essentials-neoforge-26.1.2.5.jar",
