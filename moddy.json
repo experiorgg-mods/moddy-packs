@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T19:33:47Z",
+  "updated": "2026-11-28T21:48:02Z",
   "launcher": {
     "build": 5,
     "key": "17ca4f63f108d807d2f9a1d7a4ddfcc14262beca",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 16,
-      "updated": "2026-11-28T19:33:47Z",
+      "version": 17,
+      "updated": "2026-11-28T21:48:02Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -369,6 +369,12 @@
           "sha1": "f8401d692108c2799a1fedec80a5e494ef1fdd6d",
           "size": 232222,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/f8401d692108c2799a1fedec80a5e494ef1fdd6d.jar"
+        },
+        {
+          "path": "mods/create-adapted-26.1.2-1.31-public-external-assets.jar",
+          "sha1": "05e8e37ee647a2809b28ff83d0e4dae720a01b70",
+          "size": 11606209,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/05e8e37ee647a2809b28ff83d0e4dae720a01b70.jar"
         },
         {
           "path": "mods/cristellib-neoforge-26.1.2-3.1.13.jar",
@@ -795,12 +801,6 @@
           "sha1": "72515decb972508607dafc32a80c1630736892c5",
           "size": 3039808,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/72515decb972508607dafc32a80c1630736892c5.jar"
-        },
-        {
-          "path": "mods/holdmyitems-2.2.1-port.1-neoforge-26.1.2.jar",
-          "sha1": "905ea620c6946d1039844440b4c98434144c2f09",
-          "size": 112647,
-          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/905ea620c6946d1039844440b4c98434144c2f09.jar"
         },
         {
           "path": "mods/HostileNeuralNetworks-26.1.2-7.0.0.jar",
@@ -9558,7 +9558,7 @@
         }
       ],
       "overrides": {
-        "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/ov-5c79c405900fe86cd140cf858e867a39e9dbcfab.zip",
+        "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/ov-aaa34a28f96c36f13ad6851b22296f6acacdb1f9.zip",
         "files": [
           {
             "path": "config/advanced_ae-client.toml",
@@ -10679,6 +10679,11 @@
             "path": "config/crash_assistant/modlist.json",
             "sha1": "fa57dc323a985b4ff0fd0dfb8053a994ebf20575",
             "size": 87653
+          },
+          {
+            "path": "config/create-adapted/external-assets/create-1.21.1-6.0.10.jar",
+            "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+            "size": 19123767
           },
           {
             "path": "config/cristellib/ae2/structure_placement_config.json5",
