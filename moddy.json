@@ -1,13 +1,13 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T21:48:02Z",
+  "updated": "2026-11-28T22:00:34Z",
   "launcher": {
-    "build": 5,
-    "key": "17ca4f63f108d807d2f9a1d7a4ddfcc14262beca",
+    "build": 6,
+    "key": "28234a86fceff0bb729ae4552168d573dda728e6",
     "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/Moddy.zip",
-    "sha1": "14e16c5ee207573aceb5457452841b37d8fa85a1",
-    "size": 64158
+    "sha1": "4393a81e600b5dea559f7ae6d3e4806fad500f80",
+    "size": 64314
   },
   "packs": [
     {
