@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-29T09:25:15Z",
+  "updated": "2026-11-29T19:28:23Z",
   "launcher": {
     "build": 6,
     "key": "28234a86fceff0bb729ae4552168d573dda728e6",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 21,
-      "updated": "2026-11-29T09:25:15Z",
+      "version": 22,
+      "updated": "2026-11-29T19:28:23Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -687,6 +687,12 @@
           "sha1": "cfd15b80a72a499f964f12b6ee6f03bef4bf0aab",
           "size": 514297,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/cfd15b80a72a499f964f12b6ee6f03bef4bf0aab.jar"
+        },
+        {
+          "path": "mods/ftb-chunks-neoforge-26.1.2.11.jar",
+          "sha1": "8c9e95bc73d23323fe862f6842d6a6962787a0b4",
+          "size": 746683,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/8c9e95bc73d23323fe862f6842d6a6962787a0b4.jar"
         },
         {
           "path": "mods/ftb-essentials-neoforge-26.1.2.5.jar",
@@ -1361,10 +1367,10 @@
           "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/c4uzJQYp/Placebo-26.1.2-10.0.2.jar"
         },
         {
-          "path": "mods/plainpower-1.2.1-neoforge-26.1.2.jar",
-          "sha1": "5a5b657b6faeb9757ed085754d23b818a02756aa",
-          "size": 348824,
-          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/5a5b657b6faeb9757ed085754d23b818a02756aa.jar"
+          "path": "mods/plainpower-1.2.2-neoforge-26.1.2.jar",
+          "sha1": "98cb9da9b10938f91f8301be574ca251a4e87e2f",
+          "size": 349041,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/98cb9da9b10938f91f8301be574ca251a4e87e2f.jar"
         },
         {
           "path": "mods/PlayerAnimationLibMerged-1.2.9-mc.26.1.jar",
