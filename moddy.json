@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "My Modpacks",
-  "updated": "2026-11-28T22:44:54Z",
+  "updated": "2026-11-29T09:05:14Z",
   "launcher": {
     "build": 6,
     "key": "28234a86fceff0bb729ae4552168d573dda728e6",
@@ -14,8 +14,8 @@
       "id": "all-the-mods-11",
       "name": "All The Mods 11 - Experior's Version",
       "description": "",
-      "version": 19,
-      "updated": "2026-11-28T22:35:33Z",
+      "version": 20,
+      "updated": "2026-11-29T09:05:14Z",
       "changelog": "",
       "minecraft": "26.1.2",
       "loader": "neoforge",
@@ -375,6 +375,12 @@
           "sha1": "05e8e37ee647a2809b28ff83d0e4dae720a01b70",
           "size": 11606209,
           "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/05e8e37ee647a2809b28ff83d0e4dae720a01b70.jar"
+        },
+        {
+          "path": "mods/createjeifix-1.0.0-neoforge-26.1.2.jar",
+          "sha1": "51a40a5617828ac76453148c2014a2827ccd5941",
+          "size": 5841,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/51a40a5617828ac76453148c2014a2827ccd5941.jar"
         },
         {
           "path": "mods/cristellib-neoforge-26.1.2-3.1.13.jar",
@@ -1041,6 +1047,12 @@
           "sha1": "365f0dde007f00b516520b037dd579f3fc8713e5",
           "size": 1018014,
           "url": "https://cdn.modrinth.com/data/UKDLi1GJ/versions/53zuvuaZ/livingthings-neoforge-26.1.2-2.3.2.jar"
+        },
+        {
+          "path": "mods/loadboost-1.0.0-neoforge-26.1.2.jar",
+          "sha1": "40d7a035f8bfc815cdfcffc7d759f003a28aaa36",
+          "size": 22396,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/40d7a035f8bfc815cdfcffc7d759f003a28aaa36.jar"
         },
         {
           "path": "mods/logisticsnetworks-26.1.2-1.14.0.jar",
@@ -31230,9 +31242,9 @@
       "id": "plain-power-test",
       "name": "Plain Power Test",
       "description": "Test pack for the Plain Power mod (with Jade and JEI).",
-      "version": 5,
-      "updated": "2026-11-27T21:07:28Z",
-      "changelog": "Plain Power 1.0.5: all blocks stack to 16, lava generators keep their lava when broken, generators no longer flicker between fuel items, simpler cleaner textures.",
+      "version": 6,
+      "updated": "2026-11-29T09:05:14Z",
+      "changelog": "Plain Power 1.2.0: new tier recipe (item in the middle, 6 material around, 2 blocks or nether stars in the bottom corners), power banks now use the same six material tiers (upgrade kits removed), every tier looks like its material.",
       "minecraft": "26.1.2",
       "loader": "neoforge",
       "loaderVersion": "26.1.2.129",
@@ -31251,10 +31263,10 @@
           "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/60HrmNPh/jei-26.1.2-neoforge-29.53.0.115.jar"
         },
         {
-          "path": "mods/plainpower-1.0.5-neoforge-26.1.2.jar",
-          "sha1": "76320a2bc9c0a448975ecadaa6ec6429be95f034",
-          "size": 255612,
-          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/76320a2bc9c0a448975ecadaa6ec6429be95f034.jar"
+          "path": "mods/plainpower-1.2.0-neoforge-26.1.2.jar",
+          "sha1": "a184a8688af83fe5dc1b3ad189db8b6eab2dfff3",
+          "size": 347961,
+          "url": "https://github.com/experiorgg-mods/moddy-packs/releases/download/files/a184a8688af83fe5dc1b3ad189db8b6eab2dfff3.jar"
         }
       ]
     }
